@@ -1,0 +1,6 @@
+{
+  "name": "Voice3D AI",
+  "description": "Turn your voice into interactive 3D character animation with AI scene direction and video export.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
